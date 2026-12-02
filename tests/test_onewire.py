@@ -8,7 +8,7 @@ from unittest.mock import MagicMock, patch
 import pytest
 
 import onewire
-from onewire import (
+from onewire import (  # pylint: disable=no-name-in-module
     ONEWIRE,
     ONEWIREDATA,
     EDS0065DATA,
