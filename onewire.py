@@ -198,7 +198,7 @@ class ONEWIRE(HardwareSensorBase):
             return b''
         try:
             retval = self.sock.recv(25000)
-            self.report_debug(f"Received: {retval.decode("ascii")}")
+            self.report_debug(f"Received: {retval.decode('ascii')}")
             return retval
         except Exception as ex:
             raise IOError(f"Failed to _read_reply message: {ex}") from ex
