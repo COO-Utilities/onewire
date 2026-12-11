@@ -1,6 +1,6 @@
 # Onewire Environmental Sensor
 
-<!-- teamcity-status -->[![TeamCity](https://img.shields.io/github/checks-status/COO-Utilities/onewire/main?label=TeamCity)](http://plum.caltech.edu:8112/buildConfiguration/CooUtilities_onewire)
+[![TeamCity](https://img.shields.io/github/checks-status/COO-Utilities/onewire/main?label=TeamCity)](http://plum.caltech.edu:8112/buildConfiguration/CooUtilities_onewire) <!-- teamcity-status -->
 
 Low-level Python modules to communicate with Embedded Data Systems OW-SERVER device.
 It supports reading temperature, humidity, dew point, humidex, heat index,
